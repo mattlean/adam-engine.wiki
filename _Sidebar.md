@@ -1,1 +1,1 @@
-[go to What is a game object?](test)
+[go to What is a game object?](#test)
