@@ -1,7 +1,3 @@
-[test](#baz)
-[test2](#i am more than one word)
-[test3](#i-am-more-than-one-word)
-
 # What is a game object?
 A game object is an object that exists within the game engine and is necessary for the game to function.
 
