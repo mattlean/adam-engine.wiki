@@ -1,8 +1,8 @@
 # Table of Contents
-1. [What is a game object?](#What-is-a-game-object?)
-2. [World Objects](#World-objects)
-  1. [What is a world object?](#What-is-a-world-object?)
-  2. [World object types](#World-object-types)
+1. [What is a game object?](#what-is-a-game-object)
+2. [World Objects](#world-objects)
+  1. [What is a world object?](#what-is-a-world-object)
+  2. [World object types](#world-object-types)
 
 # What is a game object?
 A game object is an object that exists within the game engine and is necessary for the game to function.
