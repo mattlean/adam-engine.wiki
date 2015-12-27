@@ -1,5 +1,6 @@
 [test](#baz)
-[test2](#What-is-a-game-object?)
+[test2](#i am more than one word)
+[test3](#i-am-more-than-one-word)
 
 # What is a game object?
 A game object is an object that exists within the game engine and is necessary for the game to function.
@@ -20,3 +21,5 @@ Used to draw sprites on the screen.
 Used to draw rectangles on the screen.
 
 ## baz
+
+## i am more than one word
