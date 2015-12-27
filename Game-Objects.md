@@ -1,4 +1,4 @@
-# Table of Contents
+# Contents
 1. [What is a game object?](#what-is-a-game-object)
 2. [World Objects](#world-objects)
   1. [What is a world object?](#what-is-a-world-object)
